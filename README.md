@@ -1,4 +1,4 @@
-# Python & Pandas Data Analysis Portfolio
+# Pandas Data Analysis 
 
 A collection of practical data analysis projects using **Python, Pandas, NumPy, Matplotlib, Seaborn, and Jupyter Notebook**. This repository demonstrates data manipulation, data cleaning, transformation, exploratory data analysis (EDA), and visualization through structured, hands-on examples.
 
