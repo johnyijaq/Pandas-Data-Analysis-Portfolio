@@ -1,0 +1,8 @@
+# Core libraries used in the notebooks
+pandas>=2.1        # DataFrame.map (used in notebook 15) needs pandas 2.1 or newer
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+
+# To run the notebooks
+jupyterlab>=4.0
